@@ -1,0 +1,8 @@
+[
+  { "id": 1, "name": "Alice Johnson", "email": "alice@email.com" },
+  { "id": 2, "name": "Bob Smith", "email": "bob@email.com" },
+  { "id": 3, "name": "Charlie Davis", "email": "charlie.davis@gmail.com" },
+  { "id": 4, "name": "Diana Martinez", "email": "diana.martinez@yahoo.com" },
+  { "id": 5, "name": "Ethan Brown", "email": "ethan_brown@outlook.com" },
+  { "id": 6, "name": "Zoë Chen", "email": "zoe.chen@icloud.com" }
+]
